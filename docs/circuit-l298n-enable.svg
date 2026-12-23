@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1198 358" width="1198" height="358" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1198" height="358" fill="#ffffff"/>
+<text x="599" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Variant: L298N with enable pins</text>
+<rect x="484" y="70" width="230" height="232" rx="10" fill="#0f766e"/>
+<text x="599" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">Arduino Uno</text>
+<rect x="24" y="70" width="270" height="214" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="2"/>
+<text x="159" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">L298N driver</text>
+<line x1="294" y1="114" x2="484" y2="114" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="114" r="3.5" fill="#2563eb"/><circle cx="484" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="284" y="118" text-anchor="end" font-size="12.5" fill="#0f172a">ENA</text>
+<text x="494" y="118" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D9</text>
+<line x1="294" y1="140" x2="484" y2="140" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="140" r="3.5" fill="#2563eb"/><circle cx="484" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="284" y="144" text-anchor="end" font-size="12.5" fill="#0f172a">IN1</text>
+<text x="494" y="144" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D8</text>
+<line x1="294" y1="166" x2="484" y2="166" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="166" r="3.5" fill="#2563eb"/><circle cx="484" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="284" y="170" text-anchor="end" font-size="12.5" fill="#0f172a">IN2</text>
+<text x="494" y="170" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D7</text>
+<line x1="294" y1="192" x2="484" y2="192" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="192" r="3.5" fill="#2563eb"/><circle cx="484" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="284" y="196" text-anchor="end" font-size="12.5" fill="#0f172a">IN3</text>
+<text x="494" y="196" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D6</text>
+<line x1="294" y1="218" x2="484" y2="218" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="218" r="3.5" fill="#2563eb"/><circle cx="484" cy="218" r="3.5" fill="#fbbf24"/>
+<text x="284" y="222" text-anchor="end" font-size="12.5" fill="#0f172a">IN4</text>
+<text x="494" y="222" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D5</text>
+<line x1="294" y1="244" x2="484" y2="244" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="244" r="3.5" fill="#2563eb"/><circle cx="484" cy="244" r="3.5" fill="#fbbf24"/>
+<text x="284" y="248" text-anchor="end" font-size="12.5" fill="#0f172a">ENB</text>
+<text x="494" y="248" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D4</text>
+<text x="159" y="276" text-anchor="middle" font-size="11" fill="#475569">Remove the ENA/ENB jumpers</text>
+<rect x="904" y="70" width="270" height="162" rx="8" fill="#f8fafc" stroke="#16a34a" stroke-width="2"/>
+<text x="1039" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#16a34a">HC-05 Bluetooth</text>
+<line x1="904" y1="114" x2="714" y2="114" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="114" r="3.5" fill="#16a34a"/><circle cx="714" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="914" y="118" text-anchor="start" font-size="12.5" fill="#0f172a">VCC</text>
+<text x="704" y="118" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">5V</text>
+<line x1="904" y1="140" x2="714" y2="140" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="140" r="3.5" fill="#16a34a"/><circle cx="714" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="914" y="144" text-anchor="start" font-size="12.5" fill="#0f172a">GND</text>
+<text x="704" y="144" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">GND</text>
+<line x1="904" y1="166" x2="714" y2="166" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="166" r="3.5" fill="#16a34a"/><circle cx="714" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="914" y="170" text-anchor="start" font-size="12.5" fill="#0f172a">TXD</text>
+<text x="704" y="170" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D0 (RX)</text>
+<line x1="904" y1="192" x2="714" y2="192" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="192" r="3.5" fill="#16a34a"/><circle cx="714" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="914" y="196" text-anchor="start" font-size="12.5" fill="#0f172a">RXD (via 1k/2k divider)</text>
+<text x="704" y="196" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D1 (TX)</text>
+<text x="1039" y="224" text-anchor="middle" font-size="11" fill="#475569">Unplug TXD while uploading</text>
+<text x="599" y="338" text-anchor="middle" font-size="12.5" fill="#b91c1c">Battery → L298N; common GND.</text>
+</svg>

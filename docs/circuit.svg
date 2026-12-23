@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1198 512" width="1198" height="512" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1198" height="512" fill="#ffffff"/>
+<text x="599" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Main build (L298N)</text>
+<rect x="484" y="70" width="230" height="386" rx="10" fill="#0f766e"/>
+<text x="599" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">Arduino Uno</text>
+<rect x="24" y="70" width="270" height="162" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="2"/>
+<text x="159" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">HC-05 Bluetooth</text>
+<line x1="294" y1="114" x2="484" y2="114" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="114" r="3.5" fill="#2563eb"/><circle cx="484" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="284" y="118" text-anchor="end" font-size="12.5" fill="#0f172a">VCC</text>
+<text x="494" y="118" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">5V</text>
+<line x1="294" y1="140" x2="484" y2="140" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="140" r="3.5" fill="#2563eb"/><circle cx="484" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="284" y="144" text-anchor="end" font-size="12.5" fill="#0f172a">GND</text>
+<text x="494" y="144" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">GND</text>
+<line x1="294" y1="166" x2="484" y2="166" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="166" r="3.5" fill="#2563eb"/><circle cx="484" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="284" y="170" text-anchor="end" font-size="12.5" fill="#0f172a">TXD</text>
+<text x="494" y="170" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D0 (RX)</text>
+<line x1="294" y1="192" x2="484" y2="192" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="192" r="3.5" fill="#2563eb"/><circle cx="484" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="284" y="196" text-anchor="end" font-size="12.5" fill="#0f172a">RXD (via 1k/2k divider)</text>
+<text x="494" y="196" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D1 (TX)</text>
+<text x="159" y="224" text-anchor="middle" font-size="11" fill="#475569">Unplug TXD while uploading</text>
+<rect x="24" y="250" width="270" height="188" rx="8" fill="#f8fafc" stroke="#d97706" stroke-width="2"/>
+<text x="159" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#d97706">Lights and horn</text>
+<line x1="294" y1="294" x2="484" y2="294" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="294" r="3.5" fill="#d97706"/><circle cx="484" cy="294" r="3.5" fill="#fbbf24"/>
+<text x="284" y="298" text-anchor="end" font-size="12.5" fill="#0f172a">Front-right LED</text>
+<text x="494" y="298" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">A0</text>
+<line x1="294" y1="320" x2="484" y2="320" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="320" r="3.5" fill="#d97706"/><circle cx="484" cy="320" r="3.5" fill="#fbbf24"/>
+<text x="284" y="324" text-anchor="end" font-size="12.5" fill="#0f172a">Front-left LED</text>
+<text x="494" y="324" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">A1</text>
+<line x1="294" y1="346" x2="484" y2="346" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="346" r="3.5" fill="#d97706"/><circle cx="484" cy="346" r="3.5" fill="#fbbf24"/>
+<text x="284" y="350" text-anchor="end" font-size="12.5" fill="#0f172a">Rear-right LED</text>
+<text x="494" y="350" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">A2</text>
+<line x1="294" y1="372" x2="484" y2="372" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="372" r="3.5" fill="#d97706"/><circle cx="484" cy="372" r="3.5" fill="#fbbf24"/>
+<text x="284" y="376" text-anchor="end" font-size="12.5" fill="#0f172a">Rear-left LED</text>
+<text x="494" y="376" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">A3</text>
+<line x1="294" y1="398" x2="484" y2="398" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="398" r="3.5" fill="#d97706"/><circle cx="484" cy="398" r="3.5" fill="#fbbf24"/>
+<text x="284" y="402" text-anchor="end" font-size="12.5" fill="#0f172a">Buzzer +</text>
+<text x="494" y="402" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">A4</text>
+<text x="159" y="430" text-anchor="middle" font-size="11" fill="#475569">Each LED needs a resistor</text>
+<rect x="904" y="70" width="270" height="162" rx="8" fill="#f8fafc" stroke="#16a34a" stroke-width="2"/>
+<text x="1039" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#16a34a">L298N driver</text>
+<line x1="904" y1="114" x2="714" y2="114" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="114" r="3.5" fill="#16a34a"/><circle cx="714" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="914" y="118" text-anchor="start" font-size="12.5" fill="#0f172a">IN1</text>
+<text x="704" y="118" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D5</text>
+<line x1="904" y1="140" x2="714" y2="140" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="140" r="3.5" fill="#16a34a"/><circle cx="714" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="914" y="144" text-anchor="start" font-size="12.5" fill="#0f172a">IN2</text>
+<text x="704" y="144" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D6</text>
+<line x1="904" y1="166" x2="714" y2="166" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="166" r="3.5" fill="#16a34a"/><circle cx="714" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="914" y="170" text-anchor="start" font-size="12.5" fill="#0f172a">IN3</text>
+<text x="704" y="170" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D10</text>
+<line x1="904" y1="192" x2="714" y2="192" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="192" r="3.5" fill="#16a34a"/><circle cx="714" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="914" y="196" text-anchor="start" font-size="12.5" fill="#0f172a">IN4</text>
+<text x="704" y="196" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D11</text>
+<text x="1039" y="224" text-anchor="middle" font-size="11" fill="#475569">Keep ENA and ENB jumpers fitted</text>
+<text x="599" y="492" text-anchor="middle" font-size="12.5" fill="#b91c1c">Battery → L298N 12V input; L298N 5V → Arduino 5V; common GND.</text>
+</svg>
